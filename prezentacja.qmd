@@ -61,7 +61,7 @@ knitr::kable(LungCancer)
 ```
 
 # Slajd 4
-
+s
 Zdjęcie
 
 ![Papieroski](malborasek.jpg)
