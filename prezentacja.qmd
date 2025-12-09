@@ -1,0 +1,114 @@
+---
+title: "Ćwiczenia 9"
+author: "Adam 'Fryta' Frątczak"
+institute: "KMMiS, UPP"
+date: "2025"
+date-format: "Vibe coding w R"
+bibliography: references.bib
+execute:
+  echo: false
+format: 
+  revealjs:
+    theme: [default, theme.scss]
+    css: theme.css
+    html-math-method: mathml
+    margin-left: '3rem'
+    slide-number: true
+    navigation-mode: linear
+    embed-resources: true 
+    toc: false
+    toc-depth: 1
+    toc-title: "Plan przedmiotu"
+    show-slide-number: all
+    pdf-max-pages-per-slide: 1
+    code-block-bg: true
+    highlight-style: arrow
+progress: true
+menu: true
+smaller: true
+scrollable: false
+margin: 0.1
+revealOptions:
+  width: 1280
+  height: 720
+disable-layout: false
+transition: fade
+transition-speed: default
+engine: knitr
+---
+
+# Slajd 1
+
+Dzień dobry wieczór.
+
+# Slajd 2
+
+Dzisiaj przedstawie statystki lung cancer.
+
+::: {.callout-note .} To nie jest zwykła notatka. To czarodziejska notatka. :::
+
+# Slajd 3
+
+::: columns
+Ankiety są bardzo fajne
+:::
+
+## Tabela
+
+```{r}
+LungCancer <- read.csv("survey lung cancer.csv")
+knitr::kable(LungCancer)
+```
+
+# Slajd 4
+
+Zdjęcie
+
+![Papieroski](malborasek.jpg)
+
+# Slajd 5
+
+Zdjecie v2
+
+![e-papieros](efaja.jpg)
+
+# Slajd 6
+
+Wykres, ale coś widać, tylko bez sensu.
+
+```{r LungCancer}
+# Wczytanie danych
+data <- read.csv("survey lung cancer.csv")
+
+# 📊 Wykres 1: Rozkład przypadków raka płuc wg płci
+library(ggplot2)
+
+ggplot(data, aes(x = GENDER, fill = LUNG_CANCER)) +
+  geom_bar(position = "dodge") +
+  labs(title = "Rozkład przypadków raka płuc wg płci",
+       x = "Płeć", y = "Liczba osób") +
+  theme_minimal()
+
+```
+
+\`\`\`\`
+
+# Slajd 7
+
+cytowanie
+
+Wedlug @hadley2016 cytowanie jest słabe.
+
+# Slajd 8
+
+cytowanie v2
+
+According to @pimper2007 citing is weak.
+
+# Slajd 9
+
+cytowanie v3
+
+Jak mówi @ap: "Wielka moc wiąże się z dużą ilością pieniędzy"
+
+# Slajd 10
